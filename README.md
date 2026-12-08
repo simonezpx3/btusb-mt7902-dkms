@@ -1,5 +1,9 @@
 # MediaTek MT7902 Bluetooth DKMS Driver & Power Fix (`0489:e156`)
 
+> [!NOTE]
+> **Upstreamed in Linux 7.3 (`8ec03dcf98f9`):** Support for Foxconn MT7902 (`0489:e156`) has been merged into mainline Linux **7.3+** (`btusb: Add new VID/PID 0x0489/0xe156 for MT7902`, commit [`8ec03dcf98f9`](https://git.kernel.org/linus/8ec03dcf98f985c5c9b512d7e8d04911bce1cf21)).  
+> On kernels **>= 7.3**, this DKMS patch is **no longer required** and this repository is archived as a reference for older/LTS kernels (`< 7.3`). If you still use Sony LDAC / high-bitrate Bluetooth audio, keeping `99-bluetooth-mt7902-power.rules` (`power/control=on`) and `btusb.conf` (`enable_autosuspend=0`) is still recommended.
+
 [![Version](https://img.shields.io/badge/version-1.1.1-3b82f6.svg)](https://github.com/simonezpx3/btusb-mt7902-dkms/releases/tag/v1.1.1)
 [![Arch Linux](https://img.shields.io/badge/arch--linux-compatible-1793d1.svg?logo=arch-linux&logoColor=white)](https://archlinux.org)
 [![Omarchy](https://img.shields.io/badge/omarchy-compatible-10b981.svg)](https://github.com/omacom/omarchy)
